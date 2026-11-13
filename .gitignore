@@ -46,18 +46,15 @@ venv/
 # Local JSON exports may contain evaluator data
 data-exports/
 
-# SQLite side files (ไม่ใช่ตัว DB หลัก)
+# SQLite database files
+database/*.db
 database/*.db-journal
 database/*.db-shm
 database/*.db-wal
-database/*.bak
 *.db
-!database/evaluator.db
-database/*.db-journal
-database/*.db-shm
-database/*.db-wal
 
 
 .exe
 .vscode/settings.json
 .git/index.lock
+database/evaluator.db
